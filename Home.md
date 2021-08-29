@@ -1,4 +1,4 @@
-Добро пожаловать в eShop-Backend-WebAPI wiki!
+Добро пожаловать в документацию по eShop-Backend-WebAPI!
 
 ## Разделы
 * Database PostgreSQL
